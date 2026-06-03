@@ -1,0 +1,3 @@
+*.bak-bypass
+__pycache__/
+*.pyc
